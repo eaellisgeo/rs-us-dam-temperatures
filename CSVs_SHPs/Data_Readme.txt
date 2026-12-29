@@ -20,3 +20,7 @@ Files Included:
 8. Dam_Reservoir_Check -- Excel file of the dams with significant downstream differences that needed to be manually assessed for the presence of a reservoir. Completed in ArcGIS using imagery, NID, and SWORD nodes 
 
 9. Study_Dams_n287 -- Shapefile of the final 287 dams identified and used in the analysis.
+
+10. Profile_Signif_Tests -- a csv file of the 11,868 profiles used in the analysis and their Kruskal-Wallis significance test results (simple and Monte Carlo simulation). 'Significance' threshold at P < 0.05 was used to find notable profile differences. 
+
+11. Profile_Means_and_Differences -- a csv file of details (i.e., date, up/downstream mean, downstream differences) for the 8,368 profiles with notable downstream temperature differences.
